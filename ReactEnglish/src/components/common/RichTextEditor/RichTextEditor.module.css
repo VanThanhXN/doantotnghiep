@@ -1,0 +1,122 @@
+.editorWrapper {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.editor {
+  background: #ffffff;
+}
+
+.editor :global(.ql-container) {
+  min-height: 200px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #1f2937;
+}
+
+.editor :global(.ql-editor) {
+  min-height: 200px;
+  line-height: 1.6;
+}
+
+.editor :global(.ql-editor.ql-blank::before) {
+  font-style: normal;
+  color: #9ca3af;
+}
+
+.editor :global(.ql-toolbar) {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px 8px 0 0;
+  background: #f9fafb;
+}
+
+.editor :global(.ql-container) {
+  border: 1px solid #e5e7eb;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+}
+
+.editor :global(.ql-toolbar .ql-stroke) {
+  stroke: #4b5563;
+}
+
+.editor :global(.ql-toolbar .ql-fill) {
+  fill: #4b5563;
+}
+
+.editor :global(.ql-toolbar button:hover),
+.editor :global(.ql-toolbar button:focus),
+.editor :global(.ql-toolbar button.ql-active) {
+  color: #3b82f6;
+}
+
+.editor :global(.ql-toolbar button:hover .ql-stroke),
+.editor :global(.ql-toolbar button:focus .ql-stroke),
+.editor :global(.ql-toolbar button.ql-active .ql-stroke) {
+  stroke: #3b82f6;
+}
+
+.editor :global(.ql-toolbar button:hover .ql-fill),
+.editor :global(.ql-toolbar button:focus .ql-fill),
+.editor :global(.ql-toolbar button.ql-active .ql-fill) {
+  fill: #3b82f6;
+}
+
+.editor :global(.ql-editor p) {
+  margin-bottom: 12px;
+}
+
+.editor :global(.ql-editor h1),
+.editor :global(.ql-editor h2),
+.editor :global(.ql-editor h3) {
+  margin-top: 16px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.editor :global(.ql-editor ul),
+.editor :global(.ql-editor ol) {
+  padding-left: 24px;
+  margin-bottom: 12px;
+}
+
+.editor :global(.ql-editor li) {
+  margin-bottom: 6px;
+}
+
+.editor :global(.ql-editor a) {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+
+.editor :global(.ql-editor blockquote) {
+  border-left: 4px solid #e5e7eb;
+  padding-left: 16px;
+  margin: 12px 0;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.fallbackTextarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 200px;
+}
+
+.fallbackTextarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.fallbackTextarea:disabled {
+  background-color: #f3f4f6;
+  cursor: not-allowed;
+}
+

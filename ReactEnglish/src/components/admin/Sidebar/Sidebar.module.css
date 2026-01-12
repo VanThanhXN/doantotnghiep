@@ -1,0 +1,331 @@
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 260px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.sidebarHeader {
+  padding: 24px 20px;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.toggleButton {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  padding: 6px;
+  cursor: pointer;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  min-width: 32px;
+  min-height: 32px;
+  flex-shrink: 0;
+}
+
+.toggleButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.toggleButton svg {
+  width: 18px;
+  height: 18px;
+}
+
+.logoText {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.logoSubtext {
+  font-size: 12px;
+  color: #b0b0b0;
+  font-weight: 500;
+}
+
+.userSection {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #333;
+}
+
+.userAvatar {
+  width: 48px;
+  height: 48px;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.userInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.userName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.userRole {
+  font-size: 12px;
+  color: #b0b0b0;
+}
+
+.nav {
+  flex: 1;
+  padding: 16px 0;
+  overflow-y: auto;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  color: #b0b0b0;
+  text-decoration: none;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+.navItem:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+
+.navItemActive {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-left-color: #ffffff;
+}
+
+.navIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}
+
+.navLabel {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 16px 20px;
+  border-top: 1px solid #333;
+}
+
+.logoutButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+.logoutButton:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.logoutButton svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.logoutButton span {
+  flex: 1;
+  text-align: left;
+}
+
+/* Mobile landscape and portrait */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 240px;
+  }
+
+  .sidebarHeader {
+    padding: 20px 16px;
+  }
+
+  .toggleButton {
+    min-width: 28px;
+    min-height: 28px;
+    padding: 5px;
+  }
+
+  .toggleButton svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .logoText {
+    font-size: 18px;
+  }
+
+  .userSection {
+    padding: 16px;
+  }
+
+  .userAvatar {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .userName {
+    font-size: 13px;
+  }
+
+  .userRole {
+    font-size: 11px;
+  }
+
+  .navItem {
+    padding: 10px 16px;
+    min-height: 40px;
+  }
+
+  .navLabel {
+    font-size: 13px;
+  }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+  .sidebar {
+    width: 220px;
+  }
+
+  .sidebarHeader {
+    padding: 16px 12px;
+  }
+
+  .toggleButton {
+    min-width: 24px;
+    min-height: 24px;
+    padding: 4px;
+  }
+
+  .toggleButton svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .logoText {
+    font-size: 16px;
+  }
+
+  .logoSubtext {
+    font-size: 11px;
+  }
+
+  .userSection {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .userAvatar {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .userName {
+    font-size: 12px;
+  }
+
+  .userRole {
+    font-size: 10px;
+  }
+
+  .navItem {
+    padding: 8px 12px;
+    min-height: 36px;
+  }
+
+  .navIcon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .navIcon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .navLabel {
+    font-size: 12px;
+  }
+
+  .footer {
+    padding: 12px;
+  }
+
+  .logoutButton {
+    padding: 10px 12px;
+    font-size: 12px;
+    gap: 10px;
+    min-height: 40px;
+  }
+
+  .logoutButton svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
